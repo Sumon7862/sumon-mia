@@ -69,60 +69,84 @@ export const skillCategories = [
 
 export const projects = [
   {
+    title: "CSE Question Bank",
+    description:
+      "Full-stack app for National University CSE students. Filter previous-year papers by semester, exam year, and course code, then read or download the set and study worked solutions. Sign in to open courses and save bookmarks.",
+    link: "https://csequestionbank.com/",
+    category: "Full Stack",
+    tech: ["React", "Vite", "Tailwind", "Express"],
+  },
+  {
+    title: "Shikhoni",
+    description:
+      "Learning platform with separate dashboards for students, tutors, and parents. Students find tutors and sit mock exams, tutors run batches, homework, and fees, and parents track attendance, results, and payments.",
+    link: "https://www.shikhoni.com/",
+    category: "Full Stack",
+    tech: ["Next.js", "Tailwind", "Node.js", "Express"],
+  },
+  {
     title: "Portfolio Website",
     description:
-      "Modern, responsive portfolio built with React & Tailwind CSS showcasing projects and skills.",
+      "Modern, responsive portfolio built with React and Tailwind CSS showcasing projects and skills.",
     link: "https://sumon-mia.netlify.app/",
     category: "Web App",
     tech: ["React", "Tailwind", "Vite"],
   },
   {
-    title: "E-commerce Website",
+    title: "Shikhoni Exam Builder",
     description:
-      "Full-featured e-commerce platform with authentication, product management, and Stripe payments.",
-    link: "https://bikriplus.netlify.app/",
+      "Bangla exam-paper builder for creative, multiple-choice, and written questions in one preview. Math renders with MathJax, and the finished paper downloads as a PDF.",
+    link: "https://shikhoni-cq-template.vercel.app/",
     category: "Web App",
-    tech: ["React", "Node.js", "Stripe"],
+    tech: ["HTML", "JavaScript", "MathJax", "jsPDF"],
   },
   {
-    title: "Task Manager",
+    title: "Shikhoni MCQ Template",
     description:
-      "Clean and intuitive To-Do app with focused functionality and minimal design.",
-    link: "https://todo7862.netlify.app/",
+      "MCQ sheet builder with class, subject, and chapter fields. Questions render with MathJax, and the sheet downloads as an image.",
+    link: "https://shikhoni-mcq-template.vercel.app/",
     category: "Web App",
-    tech: ["JavaScript", "HTML", "CSS"],
+    tech: ["HTML", "JavaScript", "MathJax"],
   },
   {
-    title: "Landing Page Design",
+    title: "Premium Calculator",
     description:
-      "Professional corporate landing page with clean design and smooth navigation.",
-    link: "https://corporatelandingpagedesign.netlify.app/",
-    category: "Landing Page",
+      "Calculator with percent, clear, and backspace, plus keyboard input for digits and operators.",
+    link: "https://premium-calculator-two.vercel.app/",
+    category: "Web App",
     tech: ["HTML", "CSS", "JavaScript"],
   },
   {
-    title: "Number Guessing Game",
+    title: "FASCO",
     description:
-      "Fun and interactive number-guessing game with instant feedback and easy engagement.",
-    link: "https://sumon7862.github.io/Guessing-Game/",
-    category: "Game",
-    tech: ["JavaScript", "HTML"],
+      "Fashion shop with a product catalog, cart, wishlist, and sign-in. The React storefront talks to an Express API, and the cart stays in the browser.",
+    link: "https://fasco-xi.vercel.app/",
+    category: "Full Stack",
+    tech: ["React", "Vite", "Tailwind", "Express"],
   },
   {
-    title: "MCQ Quiz System",
+    title: "Marriage Biodata",
     description:
-      "Streamlined MCQ quiz app with clean interface and instant result feedback.",
-    link: "https://sumon7862.github.io/MCQ-Project/",
+      "Bangla and English marriage biodata form with a live preview. The photo stays in the browser, and the sheet downloads as PNG or PDF, or prints directly.",
+    link: "https://sumon7862.github.io/MarriageBiodata/",
     category: "Web App",
-    tech: ["JavaScript", "HTML", "CSS"],
+    tech: ["HTML", "Tailwind", "JavaScript", "jsPDF"],
   },
   {
-    title: "Counter",
+    title: "Bikri Plus",
     description:
-      "Minimal, responsive counter app with large buttons and immediate feedback.",
-    link: "https://sumon7862.github.io/Counter/",
+      "Storefront with shop, product details, cart, and wishlist. Products load from DummyJSON, the cart stays in the browser, and the UI switches between English and Bangla.",
+    link: "https://bikriplus.netlify.app/",
     category: "Web App",
-    tech: ["JavaScript", "HTML"],
+    tech: ["React", "Redux", "Tailwind", "Axios"],
+  },
+  {
+    title: "To-Do List",
+    description:
+      "Task list with recent tasks and overdue markers. Tasks are stored with Firebase, and an empty list shows a clear no-tasks state.",
+    link: "https://todo7862.netlify.app/",
+    category: "Web App",
+    tech: ["React", "Vite", "Tailwind", "Firebase"],
   },
 ];
 

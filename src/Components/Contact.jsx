@@ -49,12 +49,12 @@ const Contact = () => {
 
         <motion.a
           variants={item}
-          href="mailto:sumonmia7862@gmail.com"
+          href="mailto:mdsumonmia383@gmail.com"
           className="inline-flex items-center gap-2 text-indigo-600 dark:text-indigo-400
                      font-medium mb-12 hover:underline"
         >
           <Mail className="w-4 h-4" />
-          sumonmia7862@gmail.com
+          mdsumonmia383@gmail.com
         </motion.a>
 
         <motion.div
